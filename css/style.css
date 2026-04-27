@@ -1,0 +1,671 @@
+/*---------------------main-css------------------ */
+
+body {
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --main-color: #fb8957;
+  --hover-color: #ffdf61;
+  --bg-color: #f2f3f8;
+  --head-font: poppins;
+  --main-font: lato;
+}
+
+::selection {
+  background-color: var(--main-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: black;
+  font-family: var(--head-font);
+  text-transform: uppercase;
+}
+
+p {
+  color: #9b9b9b;
+  font-size: 14px;
+  font-weight: 400px;
+  line-height: 25px;
+  font-family: var(--main-font);
+  margin: 0;
+}
+ul,
+li,
+a {
+  list-style: none;
+  text-decoration: none;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+.container-2 {
+  width: 535px;
+  margin: 0 auto;
+}
+.section-head h2 {
+  color: black;
+  font-size: 48px;
+  font-weight: 700;
+  font-family: var(--head-font);
+  margin: 10px 0 30px;
+}
+.active {
+  color: var(--main-color);
+}
+
+.btn {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: var(--main-font);
+  background-color: var(--main-color);
+  text-transform: uppercase;
+  display: inline-block;
+  padding: 15px 50px;
+  margin: 0;
+  transition: all 0.5s;
+
+  &:hover {
+    font-size: 14px;
+    color: black;
+    background-color: var(--hover-color);
+  }
+}
+.btn-2 {
+  color: black;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: var(--main-font);
+  background-color: var(--hover-color);
+  text-transform: uppercase;
+  display: inline-block;
+  padding: 15px 50px;
+  margin: 0;
+  transition: all 0.5s;
+
+  &:hover {
+    font-size: 14px;
+    color: white;
+    background-color: var(--main-color);
+  }
+}
+
+/*---------------------infobar------------------ */
+#infobar .container {
+  display: flow-root;
+  padding: 20px 0 50px 0;
+}
+#infobar .company-logo {
+  float: left;
+}
+
+#infobar .container .company-info {
+  float: right;
+  margin-top: 15px;
+}
+#infobar .container .company-info .fa {
+  font-size: 35px;
+  color: var(--main-color);
+  margin-right: 15px;
+  float: left;
+}
+#infobar .container .company-info span {
+  font-family: var(--main-font);
+  color: #353535;
+  font-size: 14px;
+  display: block;
+  float: left;
+  margin-right: 50px;
+  margin-top: 10px;
+  transition: all 0.3s;
+  &:hover {
+    color: var(--main-color);
+  }
+}
+#infobar .container .company-info span:last-child {
+  font-family: var(--main-font);
+  color: #353535;
+  font-size: 16px;
+  display: block;
+  float: left;
+  margin-right: 50px;
+  margin-top: 10px;
+  transition: all 0.3s;
+  &:hover {
+    color: var(--main-color);
+  }
+}
+
+#infobar .container .social-links {
+  float: right;
+  margin-top: 10px;
+}
+#infobar .social-links ul {
+  padding: 0;
+}
+#infobar .social-links ul li {
+  display: inline;
+  margin-right: 5px;
+  padding: 7px 9px;
+  border: 1px solid var(--bg-color);
+  transition: all 0.3s;
+  a {
+    color: var(--main-color);
+    text-decoration: none;
+  }
+  &:hover {
+    background-color: var(--main-color);
+  }
+}
+
+#infobar .social-links ul li:hover .fa {
+  color: white;
+}
+
+/*---------------------menubar------------------ */
+#menubar {
+  width: 100%;
+  position: absolute;
+  left: 0;
+  top: -40px;
+}
+#menubar .container {
+  clip-path: polygon(3% 0%, 97% 0%, 100% 50%, 97% 100%, 3% 100%, 0% 50%);
+  background-color: #292929;
+  display: flow-root;
+  padding: 5px 0;
+}
+#menubar ul {
+  float: left;
+  padding: 0;
+}
+#menubar ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 10px;
+  margin-left: 60px;
+  text-transform: uppercase;
+}
+
+#menubar ul li a {
+  color: white;
+  font-size: 14px;
+  font-family: var(--main-font);
+  transition: all 0.5s;
+
+  &:hover {
+    color: var(--hover-color);
+  }
+}
+#menubar .container .fa {
+  float: right;
+  font-size: 22px;
+  margin: 22px 37px 0 0;
+}
+#menubar .active {
+  color: var(--hover-color);
+}
+
+/*---------------------Banner------------------ */
+#banner {
+  background: url(../images/banner);
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  position: relative;
+  .container-2 {
+    padding: 170px 0 260px;
+  }
+  h1 {
+    color: #bec9d3;
+    margin: 0;
+    font-size: 105px;
+    font-weight: 700;
+    text-align: center;
+  }
+  h3 {
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 0;
+  }
+}
+
+#banner .btn {
+  margin: 0 auto;
+}
+#banner .container-2::after {
+  content: "";
+  background-color: rgba(255, 255, 255, 0.5);
+  display: block;
+  height: 35px;
+  width: 30px;
+  position: absolute;
+  left: 250px;
+  top: 50%;
+  clip-path: polygon(60% 1%, 11% 50%, 60% 100%, 50% 100%, 0% 50%, 50% 0);
+}
+#banner .container-2::before {
+  content: "";
+  background-color: rgba(255, 255, 255, 0.5);
+  display: block;
+  height: 35px;
+  width: 30px;
+  position: absolute;
+  right: 250px;
+  top: 50%;
+  clip-path: polygon(40% 0, 90% 49%, 40% 100%, 50% 100%, 100% 50%, 50% 0);
+}
+
+/*--------------------features------------------ */
+#features {
+  background-color: #f2f3f8;
+  padding-top: 30px;
+}
+#features .container {
+  display: flow-root;
+  padding: 50px 0 70px;
+}
+#features .features-box {
+  width: 32%;
+  float: left;
+  text-align: center;
+  margin: 0 7px;
+}
+#features .features-box:hover .fa {
+  height: 80px;
+  width: 90px;
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+#features .features-box::before {
+  background-color: #e5e7e9;
+  content: "";
+  width: 1px;
+  float: right;
+  height: 210px;
+}
+
+#features .features-box .fix-box {
+  width: 80px;
+  height: 80px;
+  text-align: center;
+  margin: 0 auto;
+}
+#features .features-box span {
+  color: black;
+  font-family: var(--head-font);
+  font-size: 24px;
+  display: block;
+  padding: 10px 0 15px 0;
+  font-weight: 700;
+  transition: all 0.5s;
+
+  &:hover {
+    color: var(--main-color);
+  }
+}
+
+#features .features-icon {
+  text-align: center;
+  .fa {
+    color: white;
+    font-size: 30px;
+    background-color: var(--main-color);
+    width: 80px;
+    height: 90px;
+    line-height: 80px;
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+    transition: all 0.3s;
+  }
+}
+
+/* about-us */
+#about-us .container {
+  display: flow-root;
+  padding: 80px 0;
+}
+#about-us .about-us-desc {
+  width: 30%;
+  float: left;
+  padding: 10px;
+}
+#about-us .about-us-desc .fa {
+  color: var(--main-color);
+  margin-right: 15px;
+}
+#about-us .about-us-desc p {
+  margin-bottom: 20px;
+}
+#about-us .about-us-desc span {
+  color: black;
+  display: inline-block;
+  margin: 10px 0;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--main-font);
+  transition: all 0.5s;
+}
+#about-us .about-us-desc span:hover {
+  color: var(--main-color);
+}
+#about-us .about-us-desc .btn-2 {
+  margin-top: 40px;
+}
+
+.about-us-img {
+  width: 56%;
+  float: right;
+  position: relative;
+}
+.about-us-img img {
+  width: 100%;
+}
+.about-us-img .img-inner-box-first {
+  background-color: rgba(255, 255, 255, 0.4);
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  position: absolute;
+  top: 42%;
+  left: 42.7%;
+}
+.about-us-img .img-inner-box-second {
+  background-color: rgba(255, 255, 255, 0.8);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  position: absolute;
+  top: 45.3%;
+  left: 44.8%;
+}
+.about-us-img .fa {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 25px;
+  position: absolute;
+  top: 49%;
+  left: 48%;
+}
+
+/*--------------------brand-images------------------ */
+#Brand-images {
+  background-color: var(--bg-color);
+  display: flow-root;
+}
+#Brand-images ul {
+  padding: 30px 0;
+  text-align: center;
+}
+#Brand-images ul li {
+  display: inline-block;
+  width: 23%;
+}
+
+#Brand-images ul li img {
+  width: 60%;
+}
+#brand-image ul li::before {
+  background-color: #ea6906;
+  content: "";
+  width: 4px;
+  float: left;
+  height: 50px;
+}
+
+/*--------------------Our-projects------------------ */
+#our-projects .container {
+  display: flow-root;
+  padding: 50px 0;
+}
+#our-projects .section-head {
+  text-align: center;
+}
+#our-projects .container ul {
+  text-align: center;
+  padding: 0;
+  margin-bottom: 30px;
+}
+#our-projects .container ul li {
+  margin: 0 15px;
+  display: inline-block;
+  a {
+    color: #9b9b9b;
+    text-transform: uppercase;
+    font-family: var(--main-font);
+    transition: all 0.5s;
+  }
+}
+
+#our-projects .container ul li a:hover {
+  color: var(--main-color);
+}
+
+#our-projects .project-images {
+  width: 31.5%;
+  float: left;
+  margin: 0 27px 25px 0;
+  overflow: hidden;
+  position: relative;
+  top: 0;
+  right: 0;
+
+  img {
+    width: 100%;
+  }
+}
+
+#our-projects .project-images:nth-child(3n) {
+  margin-right: 0;
+}
+
+#our-projects .project-images:hover .inner-box {
+  position: absolute;
+  top: 0px;
+  left: 0;
+  transition: all 0.1s;
+}
+.inner-box {
+  width: 89%;
+  height: 85%;
+  background-color: rgba(46, 46, 46, 0.5);
+  border: 2px solid white;
+  margin: 20px;
+  padding: 45px 20px;
+  box-sizing: border-box;
+  position: absolute;
+  top: -275px;
+  left: 0;
+}
+.inner-box h3 {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--head-font);
+  text-align: center;
+}
+.inner-box p {
+  color: white;
+  text-align: center;
+  text-transform: capitalize;
+  font-family: var(--main-font);
+  font-size: 14px;
+}
+#our-projects .container .active {
+  color: var(--main-color);
+}
+
+/*--------------------our brochure------------------ */
+#our-brochure {
+  display: flow-root;
+  background-color: #f2f3f8;
+}
+#our-brochure .container {
+  padding: 50px 0;
+}
+#our-brochure .download-bochure {
+  float: right;
+  width: 50%;
+}
+#our-brochure .download-bochure h2 {
+  font-family: var(--head-font);
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+#our-brochure .download-bochure p {
+  margin: 20px 0 25px 0;
+}
+#our-brochure .btn-2 {
+  margin-right: 15px;
+}
+#our-brochure::before {
+  content: "";
+  background-color: #e4e5ec;
+  width: 45%;
+  display: block;
+  height: 350px;
+  float: left;
+  clip-path: polygon(0% 0%, 92% 0%, 100% 50%, 92% 100%, 0% 100%);
+}
+/*--------------------news------------------ */
+#news .container {
+  display: flow-root;
+  margin-bottom: 100px;
+}
+#news .section-head {
+  text-align: center;
+  margin: 100px 0 40px;
+}
+
+#news .container img {
+  width: 50%;
+  float: left;
+}
+#news .news-box {
+  display: flow-root;
+  background-color: var(--bg-color);
+}
+#news .news-desc {
+  float: left;
+  padding-left: 50px;
+  width: 100%;
+  background-color: #f2f3f8;
+  transition: all 0.3s;
+  box-sizing: border-box;
+  border: 6px solid var(--bg-color);
+
+  &:hover {
+    background-color: #ffffff;
+    border: 6px solid var(--hover-color);
+  }
+}
+#news .news-desc h3 {
+  font-family: var(--head-font);
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: capitalize;
+  transition: all 0.5s;
+
+  &:hover {
+    color: var(--main-color);
+  }
+}
+#news .news-desc .fa {
+  color: var(--main-color);
+  margin-right: 3px;
+}
+#news .news-desc span {
+  color: black;
+  font-family: var(--main-font);
+  margin-right: 15px;
+}
+#news .news-desc p {
+  margin: 10px 0 40px 0;
+}
+/*--------------------quote------------------ */
+#quote {
+  background: url(../images/parallax.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 0 -310px;
+
+  .container {
+    display: flow-root;
+    padding: 20px;
+  }
+  h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 50px 0;
+    text-transform: capitalize;
+    float: left;
+  }
+}
+#quote .btn {
+  float: right;
+  margin: 50px 0;
+}
+/*--------------------comapny-deatils------------------ */
+#company-details .container {
+  display: flow-root;
+  padding: 50px 0;
+}
+.company-logo-last {
+  float: left;
+  width: 12%;
+}
+
+.company-statement {
+  float: left;
+  width: 23%;
+}
+
+.company-contact {
+  float: left;
+  width: 60%;
+  display: flow-root;
+}
+.company-contact .details {
+  float: left;
+  width: 20%;
+  margin: 0 47px;
+}
+.company-contact .details h3 {
+  font-family: var(--main-font);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 10px 00;
+}
+.company-contact .details span {
+  color: black;
+  display: inline-block;
+  font-family: var(--main-font);
+  font-size: 13px;
+}
+
+/*--------------------footer------------------ */
+footer {
+  background-color: #292929;
+}
+footer h5 {
+  font-size: 14px;
+  font-family: var(--main-font);
+  font-weight: 400;
+  color: #9b9b9b;
+  text-align: center;
+  padding: 15px;
+  margin: 0;
+  text-transform: capitalize;
+}
